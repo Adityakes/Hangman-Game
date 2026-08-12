@@ -2,7 +2,7 @@
 
 A simple text-based Hangman game developed in Python.
 
-## Features
+# Features of this Game
 
 - Random word selection
 - 5 predefined words
